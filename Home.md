@@ -1,0 +1,2 @@
+Welcome to the MRI_Brain_Tumor_Classification_Using_Kernel_based_SVM_and-Wevelet_transformetion wiki!
+This is the Brain tumor detection and classification project
